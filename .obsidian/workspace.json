@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python/4. Funciones.md",
+                "file": "Python/Ejercicios/Ejercicio 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4. Funciones"
+              "title": "Ejercicio 1"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "09e8f86a39d68e7b",
@@ -185,11 +186,11 @@
   },
   "active": "6f70ceb8b299671d",
   "lastOpenFiles": [
-    "Python/5. POO.md",
     "Python/4. Funciones.md",
+    "Python/5. POO.md",
+    "Python/3. Control de flujo.md",
     "Python/Ejercicios/Ejercicio 1.md",
     "git/Flujo de trabajo con Git y GitHub.md",
-    "Python/3. Control de flujo.md",
     "Python/1. Introducción.md",
     "Python/2. Tipos de datos.md",
     "Python/Ejercicios",
