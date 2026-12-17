@@ -1,4 +1,4 @@
-Desde que creé rama `mejora-pagina-principal`, trabajé en otra rama (`blog/usabilidad-de-meshtastic`) y posteriormente ese trabajo fue incorporado a `main`.
+	Desde que creé rama `mejora-pagina-principal`, trabajé en otra rama (`blog/usabilidad-de-meshtastic`) y posteriormente ese trabajo fue incorporado a `main`.
 
 Para retomar mi otra asignación, volví a la rama `mejora-pagina-principal` para continuar con mi trabajo y para ello seguí el siguiente camino:
 
